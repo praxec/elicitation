@@ -235,7 +235,7 @@ async fn request_body_carries_model() {
     let _ = judge.ask(json!({"text": "hi"}), one_noul_question()).await;
     let body = stub.body(0);
 
-    assert_eq!(body["model"], "jev-latest");
+    assert_eq!(body["model"], "jev-1.16.0");
 }
 
 #[tokio::test]
