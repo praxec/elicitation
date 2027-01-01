@@ -180,7 +180,7 @@ stable `ASSIST_UNAVAILABLE` error and the six core tools are unaffected.
 | `assist.contradictions` | `{session_id}` -> meaning-level contradiction candidates the structural detectors did not flag, for you to confirm via `remediate`. |
 | `assist.phrase_question` | `{session_id}` -> a natural rewording of `question.next`'s `suggested_question`. |
 
-Config: `TYPESAFE_JEV_API_KEY` (TypeSafe) or `OPENROUTER_API_KEY` (OpenRouter);
-optional `ELICITATION_JEV_TIMEOUT_SECS`, `ELICITATION_JEV_BASE_URL` and
-`ELICITATION_JEV_MODEL`. Set `ELICITATION_ASSIST` to a non-matching list
+Jev uses the direct TypeSafe `jev-1.16.0` model with `TYPESAFE_JEV_API_KEY`.
+Use `ELICITATION_JEV_BASE_URL` to select the TypeSafe US origin when required
+and `ELICITATION_JEV_TIMEOUT_SECS` to adjust the timeout. Set `ELICITATION_ASSIST` to a non-matching list
 (e.g. `rig`) to opt out explicitly. Keys are never printed.
